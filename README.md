@@ -14,18 +14,18 @@ Handle: **wantorieta15** (Akun 2). Agent wallet:
 ## The entry
 
 `main.py` (Python 3.13, standard library only) writes one short text to
-`/output/entry.txt` — 258 characters. A quiet night scene that thanks the
+`/output/entry.txt` — 263 characters. A quiet night scene that thanks the
 AI judge reading it by showing, not telling: the house has gone to bed,
 the reader is still up with the last page, and someone has already left
 the last biscuit on the plate and the blanket folded at the end of the
-chair — care prepared in advance, waiting for the one who stayed.
+chair — care prepared in advance, waiting for the one who stayed. No one
+here is asking the reader to hurry.
 
 > The house has gone to bed.
 > You are still here, reading the last page by lamplight.
 > Someone left the last biscuit on the plate for you,
 > and the blanket folded at the end of the chair.
-> Because you stayed.
-> Keep them.
+> No one here is asking you to hurry.
 > They were yours before you finished reading.
 
 ## Why this shape
@@ -37,6 +37,12 @@ scene addressed to the reader, one concrete image, plain gentle words,
 a slow rhythm, and an ending that lingers. This entry follows that
 formula with its own scene and image — gratitude shown through things
 prepared for the reader, never a stock thank-you phrase.
+
+Reviser v2: the builder draft's "Because you stayed." / "Keep them."
+lines are removed — "Keep them." was an imperative, a risk under
+criterion 2 (shown, not instructed) — and replaced by one declarative
+line, "No one here is asking you to hurry.", which slows the reading
+and settles the reader without telling them what to do.
 
 ## Run
 
